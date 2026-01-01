@@ -1,0 +1,735 @@
+{
+    "tools": [
+        {
+            "id": "1",
+            "name": "PDF to Word",
+            "slug": "pdf-to-word",
+            "category": "pdf",
+            "seo": {
+                "metaTitle": "PDF to Word Converter - Free Online PDF to DOCX Tool",
+                "metaDescription": "Convert PDF documents to editable Word files instantly. Free online PDF to Word converter with perfect formatting preservation. No registration required.",
+                "keywords": "pdf to word, pdf to docx, convert pdf to word, pdf converter, document converter, free pdf converter",
+                "ogTitle": "Free PDF to Word Converter Online",
+                "ogDescription": "Transform your PDF files into editable Word documents in seconds. Maintain formatting, images, and layout perfectly.",
+                "ogImage": "/assets/images/thumbnails/pdf-to-word.jpg"
+            },
+            "schema": {
+                "rating": {
+                    "ratingValue": 4.8,
+                    "ratingCount": 15234,
+                    "bestRating": 5,
+                    "worstRating": 1
+                },
+                "reviews": [
+                    {
+                        "author": "Sarah Johnson",
+                        "datePublished": "2024-12-15",
+                        "reviewBody": "Excellent tool! Converted my PDF to Word perfectly with all formatting intact. Saved me hours of work.",
+                        "reviewRating": {
+                            "ratingValue": 5,
+                            "bestRating": 5
+                        }
+                    },
+                    {
+                        "author": "Michael Chen",
+                        "datePublished": "2024-12-10",
+                        "reviewBody": "Fast and reliable. I use this tool daily for my business documents. Highly recommended!",
+                        "reviewRating": {
+                            "ratingValue": 5,
+                            "bestRating": 5
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "id": "2",
+            "name": "Image Compressor",
+            "slug": "image-compressor",
+            "category": "image",
+            "seo": {
+                "metaTitle": "Image Compressor - Reduce Image Size Up to 80% Free",
+                "metaDescription": "Compress images online without quality loss. Reduce JPG, PNG, WebP file sizes by up to 80%. Fast, free, and secure image compression tool.",
+                "keywords": "image compressor, compress image, reduce image size, optimize images, image optimizer, shrink image",
+                "ogTitle": "Free Online Image Compressor Tool",
+                "ogDescription": "Compress your images up to 80% smaller while maintaining quality. Support for JPG, PNG, WebP formats."
+            }
+        },
+        {
+            "id": "3",
+            "name": "Merge PDF",
+            "slug": "merge-pdf",
+            "category": "pdf",
+            "seo": {
+                "metaTitle": "Merge PDF Files Online - Combine Multiple PDFs Free",
+                "metaDescription": "Combine multiple PDF files into one document online. Free PDF merger tool with drag-and-drop interface. Fast and secure.",
+                "keywords": "merge pdf, combine pdf, join pdf, pdf merger, merge pdf files, combine pdf files",
+                "ogTitle": "Free PDF Merger - Combine PDFs Online",
+                "ogDescription": "Easily merge multiple PDF documents into a single file. Drag, drop, and combine PDFs in seconds."
+            }
+        },
+        {
+            "id": "4",
+            "name": "Image Resizer",
+            "slug": "image-resizer",
+            "category": "image",
+            "seo": {
+                "metaTitle": "Image Resizer - Resize Images Online Free",
+                "metaDescription": "Resize images to any dimension online. Free image resizer tool with custom width and height. Maintain aspect ratio and quality.",
+                "keywords": "image resizer, resize image, change image size, scale image, image dimensions, photo resizer",
+                "ogTitle": "Free Online Image Resizer Tool",
+                "ogDescription": "Resize your images to any dimension while maintaining quality. Perfect for web, social media, and print."
+            }
+        },
+        {
+            "id": "5",
+            "name": "Word to PDF",
+            "slug": "word-to-pdf",
+            "category": "document",
+            "seo": {
+                "metaTitle": "Word to PDF Converter - Convert DOCX to PDF Free",
+                "metaDescription": "Convert Word documents to PDF format instantly. Free online DOCX to PDF converter with perfect formatting. Secure and fast.",
+                "keywords": "word to pdf, docx to pdf, convert word to pdf, document to pdf, word converter, doc to pdf",
+                "ogTitle": "Free Word to PDF Converter Online",
+                "ogDescription": "Transform Word documents into PDF files instantly. Preserve formatting, fonts, and images perfectly."
+            }
+        },
+        {
+            "id": "6",
+            "name": "Split PDF",
+            "slug": "split-pdf",
+            "category": "pdf",
+            "seo": {
+                "metaTitle": "Split PDF - Extract Pages from PDF Online Free",
+                "metaDescription": "Split PDF files into multiple documents or extract specific pages. Free online PDF splitter tool with easy page selection.",
+                "keywords": "split pdf, extract pdf pages, divide pdf, pdf splitter, separate pdf pages, break pdf",
+                "ogTitle": "Free PDF Splitter - Extract PDF Pages",
+                "ogDescription": "Split large PDF files into smaller documents or extract specific pages. Simple and fast."
+            }
+        },
+        {
+            "id": "7",
+            "name": "Image Converter",
+            "slug": "image-converter",
+            "category": "image",
+            "seo": {
+                "metaTitle": "Image Converter - Convert JPG, PNG, WebP Online Free",
+                "metaDescription": "Convert images between formats online. Support for JPG, PNG, WebP, GIF, BMP. Free image format converter with batch processing.",
+                "keywords": "image converter, convert image format, jpg to png, png to jpg, webp converter, image format",
+                "ogTitle": "Free Online Image Format Converter",
+                "ogDescription": "Convert images between JPG, PNG, WebP, and more. Fast batch conversion with quality preservation."
+            }
+        },
+        {
+            "id": "8",
+            "name": "PDF Compressor",
+            "slug": "pdf-compressor",
+            "category": "pdf",
+            "seo": {
+                "metaTitle": "PDF Compressor - Reduce PDF File Size Online Free",
+                "metaDescription": "Compress PDF files online while maintaining quality. Free PDF compression tool to reduce file size for email and web.",
+                "keywords": "pdf compressor, compress pdf, reduce pdf size, shrink pdf, optimize pdf, pdf optimizer",
+                "ogTitle": "Free PDF Compressor - Reduce PDF Size",
+                "ogDescription": "Compress large PDF files to smaller sizes without losing quality. Perfect for email attachments."
+            }
+        },
+        {
+            "id": "9",
+            "name": "Excel to PDF",
+            "slug": "excel-to-pdf",
+            "category": "document",
+            "seo": {
+                "metaTitle": "Excel to PDF Converter - Convert XLS to PDF Free",
+                "metaDescription": "Convert Excel spreadsheets to PDF documents online. Free XLS to PDF converter with formatting preservation. Fast and secure.",
+                "keywords": "excel to pdf, xls to pdf, xlsx to pdf, spreadsheet to pdf, convert excel, excel converter",
+                "ogTitle": "Free Excel to PDF Converter Online",
+                "ogDescription": "Transform Excel spreadsheets into PDF documents instantly. Preserve tables, charts, and formatting."
+            }
+        },
+        {
+            "id": "10",
+            "name": "Image Cropper",
+            "slug": "image-cropper",
+            "category": "image",
+            "seo": {
+                "metaTitle": "Image Cropper - Crop Images Online Free",
+                "metaDescription": "Crop images to specific dimensions or aspect ratios online. Free image cropping tool with preset sizes for social media.",
+                "keywords": "image cropper, crop image, crop photo, image crop tool, photo cropper, cut image",
+                "ogTitle": "Free Online Image Cropper Tool",
+                "ogDescription": "Crop your images to perfect dimensions. Support for custom sizes and popular aspect ratios."
+            }
+        },
+        {
+            "id": "11",
+            "name": "PDF Editor",
+            "slug": "pdf-editor",
+            "category": "pdf",
+            "seo": {
+                "metaTitle": "PDF Editor - Edit PDF Files Online Free",
+                "metaDescription": "Edit PDF files online with text, images, and annotations. Free PDF editor tool with drawing and highlighting features.",
+                "keywords": "pdf editor, edit pdf, pdf annotation, add text to pdf, modify pdf, pdf markup",
+                "ogTitle": "Free Online PDF Editor Tool",
+                "ogDescription": "Edit your PDF documents online. Add text, images, shapes, and annotations easily."
+            }
+        },
+        {
+            "id": "12",
+            "name": "Background Remover",
+            "slug": "background-remover",
+            "category": "image",
+            "seo": {
+                "metaTitle": "Background Remover - Remove Image Background Free",
+                "metaDescription": "Remove backgrounds from images automatically using AI. Free background remover tool for product photos and portraits.",
+                "keywords": "background remover, remove background, transparent background, background eraser, cut out image",
+                "ogTitle": "Free AI Background Remover Tool",
+                "ogDescription": "Remove image backgrounds automatically with AI. Perfect for product photos and profile pictures."
+            }
+        },
+        {
+            "id": "13",
+            "name": "PowerPoint to PDF",
+            "slug": "powerpoint-to-pdf",
+            "category": "document",
+            "seo": {
+                "metaTitle": "PowerPoint to PDF Converter - Convert PPT to PDF Free",
+                "metaDescription": "Convert PowerPoint presentations to PDF format online. Free PPT to PDF converter with slide preservation.",
+                "keywords": "powerpoint to pdf, ppt to pdf, pptx to pdf, presentation to pdf, convert powerpoint",
+                "ogTitle": "Free PowerPoint to PDF Converter",
+                "ogDescription": "Convert PowerPoint presentations to PDF documents. Preserve slides, animations, and formatting."
+            }
+        },
+        {
+            "id": "14",
+            "name": "PDF to Excel",
+            "slug": "pdf-to-excel",
+            "category": "pdf",
+            "seo": {
+                "metaTitle": "PDF to Excel Converter - Convert PDF to XLS Free",
+                "metaDescription": "Convert PDF tables to Excel spreadsheets online. Free PDF to Excel converter with accurate data extraction.",
+                "keywords": "pdf to excel, pdf to xls, pdf to xlsx, convert pdf to excel, pdf table extractor",
+                "ogTitle": "Free PDF to Excel Converter Online",
+                "ogDescription": "Extract tables from PDF files and convert to Excel spreadsheets. Accurate data conversion."
+            }
+        },
+        {
+            "id": "15",
+            "name": "Image Rotator",
+            "slug": "image-rotator",
+            "category": "image",
+            "seo": {
+                "metaTitle": "Image Rotator - Rotate Images Online Free",
+                "metaDescription": "Rotate images by any angle online. Free image rotation tool with 90\u00b0, 180\u00b0, 270\u00b0 presets and custom angles.",
+                "keywords": "rotate image, image rotator, flip image, turn image, rotate photo, image rotation",
+                "ogTitle": "Free Online Image Rotator Tool",
+                "ogDescription": "Rotate your images to any angle. Quick presets for 90\u00b0, 180\u00b0, and 270\u00b0 rotations."
+            }
+        },
+        {
+            "id": "16",
+            "name": "PDF to PowerPoint",
+            "slug": "pdf-to-powerpoint",
+            "category": "pdf",
+            "seo": {
+                "metaTitle": "PDF to PowerPoint Converter - Convert PDF to PPT Free",
+                "metaDescription": "Convert PDF documents to editable PowerPoint presentations. Free PDF to PPT converter online.",
+                "keywords": "pdf to powerpoint, pdf to ppt, pdf to pptx, convert pdf to presentation",
+                "ogTitle": "Free PDF to PowerPoint Converter",
+                "ogDescription": "Transform PDF files into editable PowerPoint presentations. Maintain layout and formatting."
+            }
+        },
+        {
+            "id": "17",
+            "name": "Watermark Remover",
+            "slug": "watermark-remover",
+            "category": "image",
+            "seo": {
+                "metaTitle": "Watermark Remover - Remove Watermarks from Images Free",
+                "metaDescription": "Remove watermarks from images online using AI. Free watermark remover tool for photos and documents.",
+                "keywords": "watermark remover, remove watermark, delete watermark, watermark eraser, unwatermark",
+                "ogTitle": "Free AI Watermark Remover Tool",
+                "ogDescription": "Remove watermarks from images automatically. Clean and restore your photos easily."
+            }
+        },
+        {
+            "id": "18",
+            "name": "PDF Password Remover",
+            "slug": "pdf-password-remover",
+            "category": "pdf",
+            "seo": {
+                "metaTitle": "PDF Password Remover - Unlock PDF Files Free",
+                "metaDescription": "Remove passwords from PDF files online. Free PDF unlock tool to remove restrictions and security.",
+                "keywords": "pdf password remover, unlock pdf, remove pdf password, pdf unlocker, decrypt pdf",
+                "ogTitle": "Free PDF Password Remover Tool",
+                "ogDescription": "Unlock password-protected PDF files. Remove restrictions and security from PDFs."
+            }
+        },
+        {
+            "id": "19",
+            "name": "Image to Text",
+            "slug": "image-to-text",
+            "category": "utility",
+            "seo": {
+                "metaTitle": "Image to Text Converter - OCR Online Free",
+                "metaDescription": "Extract text from images using OCR technology. Free image to text converter for JPG, PNG, and scanned documents.",
+                "keywords": "image to text, ocr, extract text from image, image text recognition, photo to text",
+                "ogTitle": "Free OCR - Image to Text Converter",
+                "ogDescription": "Convert images to editable text using advanced OCR. Extract text from photos and scans."
+            }
+        },
+        {
+            "id": "20",
+            "name": "PDF to JPG",
+            "slug": "pdf-to-jpg",
+            "category": "pdf",
+            "seo": {
+                "metaTitle": "PDF to JPG Converter - Convert PDF to Images Free",
+                "metaDescription": "Convert PDF pages to JPG images online. Free PDF to image converter with high-quality output.",
+                "keywords": "pdf to jpg, pdf to image, convert pdf to jpg, pdf to jpeg, pdf image extractor",
+                "ogTitle": "Free PDF to JPG Converter Online",
+                "ogDescription": "Convert PDF documents to JPG images. Extract all pages or select specific ones."
+            }
+        },
+        {
+            "id": "21",
+            "name": "QR Code Generator",
+            "slug": "qr-code-generator",
+            "category": "utility",
+            "seo": {
+                "metaTitle": "QR Code Generator - Create QR Codes Free Online",
+                "metaDescription": "Generate QR codes for URLs, text, and contact info. Free QR code maker with customization options.",
+                "keywords": "qr code generator, create qr code, qr code maker, generate qr code, free qr code",
+                "ogTitle": "Free QR Code Generator Tool",
+                "ogDescription": "Create custom QR codes for websites, text, and more. Download in multiple formats."
+            }
+        },
+        {
+            "id": "22",
+            "name": "JPG to PDF",
+            "slug": "jpg-to-pdf",
+            "category": "image",
+            "seo": {
+                "metaTitle": "JPG to PDF Converter - Convert Images to PDF Free",
+                "metaDescription": "Convert JPG images to PDF documents online. Free image to PDF converter with batch processing.",
+                "keywords": "jpg to pdf, image to pdf, convert jpg to pdf, photo to pdf, pictures to pdf",
+                "ogTitle": "Free JPG to PDF Converter Online",
+                "ogDescription": "Transform JPG images into PDF documents. Combine multiple images into one PDF."
+            }
+        },
+        {
+            "id": "23",
+            "name": "PDF Protect",
+            "slug": "pdf-protect",
+            "category": "pdf",
+            "seo": {
+                "metaTitle": "PDF Password Protector - Secure PDF Files Free",
+                "metaDescription": "Add password protection to PDF files online. Free PDF security tool to encrypt and protect documents.",
+                "keywords": "pdf protect, password protect pdf, secure pdf, encrypt pdf, pdf security, lock pdf",
+                "ogTitle": "Free PDF Password Protection Tool",
+                "ogDescription": "Secure your PDF files with password protection. Encrypt and protect sensitive documents."
+            }
+        },
+        {
+            "id": "24",
+            "name": "Image Filters",
+            "slug": "image-filters",
+            "category": "image",
+            "seo": {
+                "metaTitle": "Image Filters - Apply Photo Effects Online Free",
+                "metaDescription": "Apply filters and effects to images online. Free photo filter tool with vintage, black & white, and artistic effects.",
+                "keywords": "image filters, photo effects, apply filters, image effects, photo filters, instagram filters",
+                "ogTitle": "Free Online Image Filter Tool",
+                "ogDescription": "Enhance your photos with professional filters. Apply vintage, artistic, and creative effects."
+            }
+        },
+        {
+            "id": "25",
+            "name": "HTML to PDF",
+            "slug": "html-to-pdf",
+            "category": "document",
+            "seo": {
+                "metaTitle": "HTML to PDF Converter - Convert Webpages to PDF Free",
+                "metaDescription": "Convert HTML pages to PDF documents online. Free webpage to PDF converter with styling preservation.",
+                "keywords": "html to pdf, webpage to pdf, convert html to pdf, website to pdf, web to pdf",
+                "ogTitle": "Free HTML to PDF Converter Online",
+                "ogDescription": "Convert HTML webpages to PDF documents. Preserve styles, images, and layout perfectly."
+            }
+        },
+        {
+            "id": "26",
+            "name": "PDF Rotate",
+            "slug": "pdf-rotate",
+            "category": "pdf",
+            "seo": {
+                "metaTitle": "PDF Rotate - Rotate PDF Pages Online Free",
+                "metaDescription": "Rotate PDF pages online. Free PDF rotation tool to fix page orientation in documents.",
+                "keywords": "rotate pdf, pdf rotate, turn pdf pages, fix pdf orientation, rotate pdf pages",
+                "ogTitle": "Free PDF Page Rotation Tool",
+                "ogDescription": "Rotate PDF pages to correct orientation. Rotate all pages or select specific ones."
+            }
+        },
+        {
+            "id": "27",
+            "name": "Image Brightness Adjuster",
+            "slug": "image-brightness",
+            "category": "image",
+            "seo": {
+                "metaTitle": "Image Brightness Adjuster - Adjust Photo Brightness Free",
+                "metaDescription": "Adjust image brightness and contrast online. Free photo brightness editor with real-time preview.",
+                "keywords": "adjust brightness, image brightness, photo brightness, brighten image, darken image",
+                "ogTitle": "Free Image Brightness Adjustment Tool",
+                "ogDescription": "Control brightness and contrast of your images. Lighten or darken photos easily."
+            }
+        },
+        {
+            "id": "28",
+            "name": "CSV to Excel",
+            "slug": "csv-to-excel",
+            "category": "document",
+            "seo": {
+                "metaTitle": "CSV to Excel Converter - Convert CSV to XLS Free",
+                "metaDescription": "Convert CSV files to Excel spreadsheets online. Free CSV to XLS converter with formatting options.",
+                "keywords": "csv to excel, csv to xls, csv to xlsx, convert csv, csv converter",
+                "ogTitle": "Free CSV to Excel Converter Online",
+                "ogDescription": "Transform CSV files into Excel spreadsheets. Preserve data structure and formatting."
+            }
+        },
+        {
+            "id": "29",
+            "name": "PDF Page Numbers",
+            "slug": "pdf-page-numbers",
+            "category": "pdf",
+            "seo": {
+                "metaTitle": "Add Page Numbers to PDF - Number PDF Pages Free",
+                "metaDescription": "Add page numbers to PDF documents online. Free PDF page numbering tool with custom positioning.",
+                "keywords": "pdf page numbers, add page numbers to pdf, number pdf pages, pdf numbering",
+                "ogTitle": "Free PDF Page Numbering Tool",
+                "ogDescription": "Add custom page numbers to your PDF documents. Choose position, format, and style."
+            }
+        },
+        {
+            "id": "30",
+            "name": "Image Blur",
+            "slug": "image-blur",
+            "category": "image",
+            "seo": {
+                "metaTitle": "Image Blur Tool - Blur Images Online Free",
+                "metaDescription": "Blur images or specific areas online. Free image blur tool for privacy and artistic effects.",
+                "keywords": "blur image, image blur, blur photo, blur tool, pixelate image, censor image",
+                "ogTitle": "Free Online Image Blur Tool",
+                "ogDescription": "Blur entire images or specific areas. Perfect for privacy protection and creative effects."
+            }
+        },
+        {
+            "id": "31",
+            "name": "JSON Formatter",
+            "slug": "json-formatter",
+            "category": "developer",
+            "seo": {
+                "metaTitle": "JSON Formatter - Format and Validate JSON Online Free",
+                "metaDescription": "Format, validate, and beautify JSON data online. Free JSON formatter with syntax highlighting and error detection.",
+                "keywords": "json formatter, format json, json validator, beautify json, json pretty print",
+                "ogTitle": "Free JSON Formatter and Validator",
+                "ogDescription": "Format and validate JSON data with syntax highlighting. Detect errors and beautify code."
+            }
+        },
+        {
+            "id": "32",
+            "name": "PDF Watermark",
+            "slug": "pdf-watermark",
+            "category": "pdf",
+            "seo": {
+                "metaTitle": "Add Watermark to PDF - PDF Watermark Tool Free",
+                "metaDescription": "Add text or image watermarks to PDF files online. Free PDF watermark tool with customization options.",
+                "keywords": "pdf watermark, add watermark to pdf, watermark pdf, pdf stamp, brand pdf",
+                "ogTitle": "Free PDF Watermark Tool Online",
+                "ogDescription": "Add custom watermarks to PDF documents. Protect and brand your files easily."
+            }
+        },
+        {
+            "id": "33",
+            "name": "Image Sharpen",
+            "slug": "image-sharpen",
+            "category": "image",
+            "seo": {
+                "metaTitle": "Image Sharpen Tool - Sharpen Blurry Photos Free",
+                "metaDescription": "Sharpen blurry images online. Free image sharpening tool to enhance photo clarity and details.",
+                "keywords": "sharpen image, image sharpen, unblur image, enhance image, sharpen photo",
+                "ogTitle": "Free Image Sharpening Tool Online",
+                "ogDescription": "Sharpen blurry photos and enhance image details. Improve clarity with one click."
+            }
+        },
+        {
+            "id": "34",
+            "name": "Base64 Encoder",
+            "slug": "base64-encoder",
+            "category": "developer",
+            "seo": {
+                "metaTitle": "Base64 Encoder - Encode and Decode Base64 Free",
+                "metaDescription": "Encode and decode Base64 strings online. Free Base64 converter for text, images, and files.",
+                "keywords": "base64 encoder, base64 decoder, encode base64, decode base64, base64 converter",
+                "ogTitle": "Free Base64 Encoder and Decoder",
+                "ogDescription": "Convert text and files to Base64 encoding. Decode Base64 strings instantly."
+            }
+        },
+        {
+            "id": "35",
+            "name": "PDF Organize",
+            "slug": "pdf-organize",
+            "category": "pdf",
+            "seo": {
+                "metaTitle": "Organize PDF Pages - Reorder PDF Pages Free",
+                "metaDescription": "Reorder and organize PDF pages online. Free PDF page organizer with drag-and-drop interface.",
+                "keywords": "organize pdf, reorder pdf pages, rearrange pdf, sort pdf pages, pdf organizer",
+                "ogTitle": "Free PDF Page Organizer Tool",
+                "ogDescription": "Reorder PDF pages with drag-and-drop. Organize your documents efficiently."
+            }
+        },
+        {
+            "id": "36",
+            "name": "Color Picker",
+            "slug": "color-picker",
+            "category": "utility",
+            "seo": {
+                "metaTitle": "Color Picker - Extract Colors from Images Free",
+                "metaDescription": "Pick colors from images and get HEX, RGB, HSL codes. Free color picker tool for designers.",
+                "keywords": "color picker, pick color, color extractor, hex color picker, rgb color picker",
+                "ogTitle": "Free Color Picker Tool Online",
+                "ogDescription": "Extract colors from images and get color codes. Perfect for designers and developers."
+            }
+        },
+        {
+            "id": "37",
+            "name": "Markdown to HTML",
+            "slug": "markdown-to-html",
+            "category": "developer",
+            "seo": {
+                "metaTitle": "Markdown to HTML Converter - Convert MD to HTML Free",
+                "metaDescription": "Convert Markdown to HTML online. Free MD to HTML converter with live preview and syntax highlighting.",
+                "keywords": "markdown to html, md to html, convert markdown, markdown converter, markdown parser",
+                "ogTitle": "Free Markdown to HTML Converter",
+                "ogDescription": "Transform Markdown documents to HTML. Live preview with syntax highlighting."
+            }
+        },
+        {
+            "id": "38",
+            "name": "PDF Delete Pages",
+            "slug": "pdf-delete-pages",
+            "category": "pdf",
+            "seo": {
+                "metaTitle": "Delete PDF Pages - Remove Pages from PDF Free",
+                "metaDescription": "Delete unwanted pages from PDF files online. Free PDF page remover tool with preview.",
+                "keywords": "delete pdf pages, remove pdf pages, delete pages from pdf, pdf page remover",
+                "ogTitle": "Free PDF Page Deletion Tool",
+                "ogDescription": "Remove unwanted pages from PDF documents. Select and delete multiple pages easily."
+            }
+        },
+        {
+            "id": "39",
+            "name": "Image Flip",
+            "slug": "image-flip",
+            "category": "image",
+            "seo": {
+                "metaTitle": "Image Flip Tool - Flip Images Horizontally & Vertically Free",
+                "metaDescription": "Flip images horizontally or vertically online. Free image flip tool with instant preview.",
+                "keywords": "flip image, mirror image, flip photo, horizontal flip, vertical flip, image mirror",
+                "ogTitle": "Free Image Flip Tool Online",
+                "ogDescription": "Flip your images horizontally or vertically. Create mirror effects instantly."
+            }
+        },
+        {
+            "id": "40",
+            "name": "URL Shortener",
+            "slug": "url-shortener",
+            "category": "utility",
+            "seo": {
+                "metaTitle": "URL Shortener - Shorten Links Free Online",
+                "metaDescription": "Shorten long URLs for free. Create short links with custom aliases and track clicks.",
+                "keywords": "url shortener, shorten url, short link, link shortener, tiny url, short url",
+                "ogTitle": "Free URL Shortener Tool",
+                "ogDescription": "Create short, memorable links from long URLs. Track clicks and manage your links."
+            }
+        },
+        {
+            "id": "41",
+            "name": "CSS Minifier",
+            "slug": "css-minifier",
+            "category": "developer",
+            "seo": {
+                "metaTitle": "CSS Minifier - Compress CSS Code Online Free",
+                "metaDescription": "Minify and compress CSS code online. Free CSS minifier to reduce file size and improve performance.",
+                "keywords": "css minifier, minify css, compress css, css compressor, optimize css",
+                "ogTitle": "Free CSS Minifier and Compressor",
+                "ogDescription": "Compress CSS code to reduce file size. Improve website loading speed."
+            }
+        },
+        {
+            "id": "42",
+            "name": "PDF Extract Pages",
+            "slug": "pdf-extract-pages",
+            "category": "pdf",
+            "seo": {
+                "metaTitle": "Extract PDF Pages - Save Specific PDF Pages Free",
+                "metaDescription": "Extract specific pages from PDF files online. Free PDF page extractor with range selection.",
+                "keywords": "extract pdf pages, save pdf pages, pdf page extractor, extract from pdf",
+                "ogTitle": "Free PDF Page Extractor Tool",
+                "ogDescription": "Extract and save specific pages from PDF documents. Select ranges or individual pages."
+            }
+        },
+        {
+            "id": "43",
+            "name": "Image Grayscale",
+            "slug": "image-grayscale",
+            "category": "image",
+            "seo": {
+                "metaTitle": "Convert Image to Grayscale - Black & White Photo Free",
+                "metaDescription": "Convert color images to grayscale online. Free black and white photo converter with adjustable intensity.",
+                "keywords": "grayscale image, black and white, convert to grayscale, desaturate image, monochrome",
+                "ogTitle": "Free Grayscale Image Converter",
+                "ogDescription": "Transform color photos to black and white. Create stunning grayscale images."
+            }
+        },
+        {
+            "id": "44",
+            "name": "Hash Generator",
+            "slug": "hash-generator",
+            "category": "developer",
+            "seo": {
+                "metaTitle": "Hash Generator - Generate MD5, SHA1, SHA256 Free",
+                "metaDescription": "Generate hash values for text and files online. Free hash generator supporting MD5, SHA1, SHA256, and more.",
+                "keywords": "hash generator, md5 generator, sha256 generator, generate hash, checksum calculator",
+                "ogTitle": "Free Hash Generator Tool Online",
+                "ogDescription": "Generate cryptographic hashes for text and files. Support for multiple algorithms."
+            }
+        },
+        {
+            "id": "45",
+            "name": "PDF Repair",
+            "slug": "pdf-repair",
+            "category": "pdf",
+            "seo": {
+                "metaTitle": "PDF Repair Tool - Fix Corrupted PDF Files Free",
+                "metaDescription": "Repair corrupted or damaged PDF files online. Free PDF repair tool to recover unreadable documents.",
+                "keywords": "pdf repair, fix pdf, repair corrupted pdf, pdf recovery, fix damaged pdf",
+                "ogTitle": "Free PDF Repair and Recovery Tool",
+                "ogDescription": "Fix corrupted PDF files and recover data. Repair damaged documents online."
+            }
+        },
+        {
+            "id": "46",
+            "name": "Image Border",
+            "slug": "image-border",
+            "category": "image",
+            "seo": {
+                "metaTitle": "Add Border to Image - Image Border Tool Free",
+                "metaDescription": "Add custom borders to images online. Free image border tool with color, width, and style options.",
+                "keywords": "add border to image, image border, photo border, frame image, border tool",
+                "ogTitle": "Free Image Border Tool Online",
+                "ogDescription": "Add custom borders and frames to your images. Choose colors, widths, and styles."
+            }
+        },
+        {
+            "id": "47",
+            "name": "Lorem Ipsum Generator",
+            "slug": "lorem-ipsum-generator",
+            "category": "utility",
+            "seo": {
+                "metaTitle": "Lorem Ipsum Generator - Generate Placeholder Text Free",
+                "metaDescription": "Generate Lorem Ipsum placeholder text online. Free text generator for paragraphs, words, and sentences.",
+                "keywords": "lorem ipsum, placeholder text, dummy text, text generator, lorem ipsum generator",
+                "ogTitle": "Free Lorem Ipsum Text Generator",
+                "ogDescription": "Generate Lorem Ipsum placeholder text for your designs. Customize paragraphs and length."
+            }
+        },
+        {
+            "id": "48",
+            "name": "JavaScript Minifier",
+            "slug": "javascript-minifier",
+            "category": "developer",
+            "seo": {
+                "metaTitle": "JavaScript Minifier - Compress JS Code Online Free",
+                "metaDescription": "Minify and compress JavaScript code online. Free JS minifier to reduce file size and optimize performance.",
+                "keywords": "javascript minifier, minify js, compress javascript, js compressor, optimize js",
+                "ogTitle": "Free JavaScript Minifier Tool",
+                "ogDescription": "Compress JavaScript code to reduce file size. Improve website performance."
+            }
+        },
+        {
+            "id": "49",
+            "name": "PDF Sign",
+            "slug": "pdf-sign",
+            "category": "pdf",
+            "seo": {
+                "metaTitle": "Sign PDF Online - Add Signature to PDF Free",
+                "metaDescription": "Sign PDF documents online with digital signatures. Free PDF signing tool with drawing and upload options.",
+                "keywords": "sign pdf, pdf signature, digital signature, esign pdf, sign document online",
+                "ogTitle": "Free PDF Signature Tool Online",
+                "ogDescription": "Add your signature to PDF documents. Draw, type, or upload signature images."
+            }
+        },
+        {
+            "id": "50",
+            "name": "Image Saturation",
+            "slug": "image-saturation",
+            "category": "image",
+            "seo": {
+                "metaTitle": "Adjust Image Saturation - Color Intensity Tool Free",
+                "metaDescription": "Adjust image saturation and color intensity online. Free photo saturation editor with real-time preview.",
+                "keywords": "image saturation, adjust saturation, color intensity, vibrant colors, desaturate",
+                "ogTitle": "Free Image Saturation Adjustment Tool",
+                "ogDescription": "Control color saturation in your images. Make colors more vibrant or muted."
+            }
+        },
+        {
+            "id": "51",
+            "name": "Regex Tester",
+            "slug": "regex-tester",
+            "category": "developer",
+            "seo": {
+                "metaTitle": "Regex Tester - Test Regular Expressions Online Free",
+                "metaDescription": "Test and debug regular expressions online. Free regex tester with syntax highlighting and match visualization.",
+                "keywords": "regex tester, test regex, regular expression tester, regex validator, regex debugger",
+                "ogTitle": "Free Regular Expression Tester",
+                "ogDescription": "Test regex patterns with live matching. Debug and validate regular expressions."
+            }
+        },
+        {
+            "id": "52",
+            "name": "PDF Flatten",
+            "slug": "pdf-flatten",
+            "category": "pdf",
+            "seo": {
+                "metaTitle": "Flatten PDF - Remove PDF Form Fields Free",
+                "metaDescription": "Flatten PDF forms and remove editable fields online. Free PDF flattening tool for secure documents.",
+                "keywords": "flatten pdf, pdf flatten, remove pdf fields, flatten pdf forms, lock pdf content",
+                "ogTitle": "Free PDF Flattening Tool Online",
+                "ogDescription": "Flatten PDF forms and make content non-editable. Secure your documents."
+            }
+        },
+        {
+            "id": "53",
+            "name": "Image Transparency",
+            "slug": "image-transparency",
+            "category": "image",
+            "seo": {
+                "metaTitle": "Adjust Image Transparency - Opacity Tool Free",
+                "metaDescription": "Adjust image transparency and opacity online. Free transparency editor for PNG images.",
+                "keywords": "image transparency, adjust opacity, transparent image, png transparency, opacity tool",
+                "ogTitle": "Free Image Transparency Tool",
+                "ogDescription": "Control image transparency and opacity. Create semi-transparent images easily."
+            }
+        },
+        {
+            "id": "54",
+            "name": "Timestamp Converter",
+            "slug": "timestamp-converter",
+            "category": "utility",
+            "seo": {
+                "metaTitle": "Timestamp Converter - Unix Time Converter Free",
+                "metaDescription": "Convert Unix timestamps to human-readable dates online. Free timestamp converter with timezone support.",
+                "keywords": "timestamp converter, unix timestamp, epoch converter, time converter, unix time",
+                "ogTitle": "Free Unix Timestamp Converter",
+                "ogDescription": "Convert Unix timestamps to readable dates. Support for multiple timezones."
+            }
+        }
+    ]
+}

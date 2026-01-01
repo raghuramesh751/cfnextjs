@@ -1,0 +1,111 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Background Colors */
+    --color-background: #FAFBFC; /* gray-50 */
+    --color-foreground: #1A1D23; /* gray-900 */
+    --color-card: #FFFFFF; /* white */
+    --color-card-foreground: #1A1D23; /* gray-900 */
+    --color-popover: #FFFFFF; /* white */
+    --color-popover-foreground: #1A1D23; /* gray-900 */
+    
+    /* Primary Brand Colors */
+    --color-primary: #FF4444; /* red-500 */
+    --color-primary-foreground: #FFFFFF; /* white */
+    --color-secondary: #007BFF; /* blue-600 */
+    --color-secondary-foreground: #FFFFFF; /* white */
+    
+    /* Accent Colors */
+    --color-accent: #28A745; /* green-600 */
+    --color-accent-foreground: #FFFFFF; /* white */
+    
+    /* Muted Colors */
+    --color-muted: #F8F9FA; /* gray-100 */
+    --color-muted-foreground: #6B7280; /* gray-500 */
+    
+    /* State Colors */
+    --color-success: #10B981; /* green-500 */
+    --color-success-foreground: #FFFFFF; /* white */
+    --color-warning: #F59E0B; /* amber-500 */
+    --color-warning-foreground: #FFFFFF; /* white */
+    --color-error: #EF4444; /* red-500 */
+    --color-error-foreground: #FFFFFF; /* white */
+    --color-destructive: #EF4444; /* red-500 */
+    --color-destructive-foreground: #FFFFFF; /* white */
+    
+    /* UI Elements */
+    --color-border: #E5E7EB; /* gray-200 */
+    --color-input: #E5E7EB; /* gray-200 */
+    --color-ring: #007BFF; /* blue-600 */
+    
+    /* Tool Category Colors */
+    --color-image-tools: #007BFF; /* blue-600 */
+    --color-image-tools-foreground: #FFFFFF; /* white */
+    --color-pdf-tools: #28A745; /* green-600 */
+    --color-pdf-tools-foreground: #FFFFFF; /* white */
+    --color-document-tools: #FD7E14; /* orange-500 */
+    --color-document-tools-foreground: #FFFFFF; /* white */
+    
+    /* Text Colors */
+    --color-text-primary: #1A1D23; /* gray-900 */
+    --color-text-secondary: #6B7280; /* gray-500 */
+    
+    /* Spacing & Layout */
+    --radius: 0.5rem;
+    --spacing-base: 8px;
+    --content-rhythm: 1.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  }
+  
+  code, pre {
+    font-family: 'Courier New', Courier, monospace;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .transition-smooth {
+    transition: all 0.2s ease-out;
+  }
+  
+  .transition-spring {
+    transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  }
+  
+  .shadow-card {
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  }
+  
+  .shadow-card-hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  }
+  
+  .shadow-primary-hover {
+    box-shadow: 0 8px 32px rgba(255, 68, 68, 0.15);
+  }
+  
+  .shadow-modal {
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  }
+}
